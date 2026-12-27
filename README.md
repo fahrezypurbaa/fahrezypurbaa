@@ -1,99 +1,146 @@
 <div align="center">
 
-# Fahrezy Agil Drano Romero Purba
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1726,100:164E63&height=190&section=header&text=Fahrezy%20Romero%20Purba&fontSize=36&fontColor=FFFFFF&fontAlignY=40&desc=Full-Stack%20Web%20Developer&descSize=17&descAlignY=65" alt="Fahrezy Romero Purba - Full-Stack Web Developer" />
 
-**Full-Stack Web Developer**
+<p>
+  <strong>Business Applications | Web Development | Digital Media</strong>
+</p>
 
-Laravel · PHP · MySQL · JavaScript
+<p>
+  Jakarta, Indonesia
+</p>
 
-Jakarta, Indonesia
-
-<a href="https://linkedin.com/in/fahrezyromeropurba">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-<a href="https://portezy.vercel.app">
-  <img src="https://img.shields.io/badge/Portfolio-181717?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" />
-</a>
-<a href="mailto:fahrezyromeropurba@gmail.com">
-  <img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
-</a>
+<p>
+  <a href="https://linkedin.com/in/fahrezyromeropurba"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  &nbsp;
+  <a href="https://portezy.vercel.app"><img src="https://img.shields.io/badge/Portfolio-1E293B?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  &nbsp;
+  <a href="mailto:fahrezyromeropurba@gmail.com"><img src="https://img.shields.io/badge/Email-1E293B?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
 </div>
 
 ## About Me
 
-I'm a Full-Stack Web Developer based in Jakarta, Indonesia, with experience developing Laravel-based business applications, internal reporting dashboards, and production websites.
+I'm **Fahrezy Agil Drano Romero Purba**, a Full-Stack Web Developer with professional experience developing Laravel-based business applications, internal reporting dashboards, corporate websites, and digital media platforms.
 
-My work covers backend development, database management, responsive interfaces, and application maintenance. I'm particularly interested in building web applications that simplify business operations and make information easier to access.
+My work focuses on backend development, database management, responsive interfaces, and application maintenance.
 
-## Tech Stack
+## Tech Stack & Tools
 
-**Backend & Database**
-
-<img src="https://skillicons.dev/icons?i=php,laravel,mysql" alt="PHP, Laravel, MySQL" />
-
-REST API · Relational Databases
-
-**Frontend**
-
-<img src="https://skillicons.dev/icons?i=html,css,js,bootstrap" alt="HTML, CSS, JavaScript, Bootstrap" />
-
-Responsive Web Design · SEO
-
-**Development & Design Tools**
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,xd" alt="Git, GitHub, VS Code, Figma, Adobe XD" />
+<table width="100%">
+  <tr>
+    <td align="center" width="33%">
+      <strong>Backend & Database</strong>
+      <br><br>
+      <img src="https://skillicons.dev/icons?i=php,laravel,mysql&perline=3" alt="PHP, Laravel, MySQL" />
+      <br><br>
+      <sub>REST API & Database Management</sub>
+    </td>
+    <td align="center" width="33%">
+      <strong>Frontend Development</strong>
+      <br><br>
+      <img src="https://skillicons.dev/icons?i=html,css,js,bootstrap&perline=4" alt="HTML, CSS, JavaScript, Bootstrap" />
+      <br><br>
+      <sub>Responsive Design & SEO</sub>
+    </td>
+    <td align="center" width="34%">
+      <strong>Development Tools</strong>
+      <br><br>
+      <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,xd&perline=5" alt="Git, GitHub, VS Code, Figma, Adobe XD" />
+      <br><br>
+      <sub>Development & Design</sub>
+    </td>
+  </tr>
+</table>
 
 ## Professional Experience
 
-| Company | Role | Period |
+| Company | Position | Period |
 | :--- | :--- | :--- |
-| PT Rilis Multimedia | Web Developer Intern | Aug 2026 |
-| PT Arsa Jaya Prima | Full-Stack Web Developer | May – Aug 2026 |
-| PT Intan Cahaya Mandiri Jogja | Full-Stack Web Developer | Sep 2025 – May 2026 |
+| **PT Rilis Multimedia** | Web Developer Intern | Aug 2026 |
+| **PT Arsa Jaya Prima** | Full-Stack Web Developer | May – Aug 2026 |
+| **PT Intan Cahaya Mandiri Jogja** | Full-Stack Web Developer | Sep 2025 – May 2026 |
 
 ## Selected Projects
 
-### Internal Marketing & Revenue Dashboard
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
 
-`Laravel` `MySQL` `JavaScript`
+<h3>Marketing & Revenue Dashboard</h3>
 
-Developed an internal business dashboard that centralizes prospect management, marketing KPIs, revenue tracking, and operational reporting.
+<sub>Internal Business Application</sub>
 
-*Source code is not publicly available.*
+<p>Centralized prospect management, marketing KPIs, revenue tracking, and operational reporting.</p>
 
-### Rilis.id & Rilis TV
+<img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel" />
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
 
-`Web Development` `Responsive Design`
+<p><sub>Private source code</sub></p>
 
-Redesigned digital media interfaces with a focus on content hierarchy, navigation, and visual consistency.
+</td>
+<td width="50%" valign="top">
 
-[Visit website](https://rilis.id)
+<h3>Rilis.id & Rilis TV</h3>
 
-### Arsa Training
+<sub>Digital Media Platform</sub>
 
-`Laravel` `MySQL`
+<p>Redesigned digital media interfaces, focusing on content hierarchy, navigation, and visual consistency.</p>
 
-Maintained and improved a training website through feature updates, bug fixes, responsive layouts, and SEO improvements.
+<img src="https://img.shields.io/badge/Web_Development-1E293B?style=flat-square" alt="Web Development" />
+<img src="https://img.shields.io/badge/Responsive_Design-0369A1?style=flat-square" alt="Responsive Design" />
 
-### Intan Safety K3
+<p><a href="https://rilis.id">Visit website</a></p>
 
-`Laravel` `Bootstrap` `MySQL`
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-Developed a responsive company website with content management features and SEO implementation.
+<h3>Arsa Training</h3>
 
-[Visit website](https://intansafetyk3.com)
+<sub>Training & Business Website</sub>
 
----
+<p>Application maintenance, feature updates, bug fixing, responsive layouts, and SEO improvements.</p>
 
-Additional projects and professional work are available on my [portfolio](https://portezy.vercel.app).
+<img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel" />
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
+
+</td>
+<td width="50%" valign="top">
+
+<h3>Intan Safety K3</h3>
+
+<sub>Corporate Website</sub>
+
+<p>Developed a responsive company website with content management features and SEO implementation.</p>
+
+<img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel" />
+<img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white" alt="Bootstrap" />
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
+
+<p><a href="https://intansafetyk3.com">Visit website</a></p>
+
+</td>
+</tr>
+</table>
+
+<sub>Source code for selected professional projects is not publicly available.</sub>
+
+<p align="center">
+  <a href="https://portezy.vercel.app">
+    <img src="https://img.shields.io/badge/Explore_My_Portfolio-1E293B?style=for-the-badge&logo=vercel&logoColor=white" alt="Explore My Portfolio" />
+  </a>
+</p>
 
 ## GitHub Activity
 
 <div align="center">
-  <img
-    src="https://streak-stats.demolab.com?user=fahrezypurbaa&theme=transparent&hide_border=true"
-    alt="GitHub Contribution Streak"
-    width="480"
-  />
+
+<img width="85%" src="https://streak-stats.demolab.com?user=fahrezypurbaa&theme=transparent&hide_border=true" alt="GitHub Contribution Streak" />
+
 </div>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1726,100:164E63&height=8&section=footer" alt="" />
