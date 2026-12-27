@@ -1,36 +1,24 @@
+
 <div align="center">
 
 # Hi, I'm Fahrezy Romero Purba
 
-<a href="https://github.com/fahrezypurbaa">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&duration=3000&pause=1200&color=3288E6&center=true&vCenter=true&width=650&height=55&lines=Full-Stack+Developer;PHP+%26+Laravel+Developer;Backend+Development;Building+Business+Applications" alt="Full-Stack Developer" />
-</a>
-
-**Backend Development | Business Applications | Web Development**
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&duration=3000&pause=1200&color=3288E6&center=true&vCenter=true&width=650&height=50&lines=Full-Stack+Developer;PHP+%26+Laravel+Developer;Backend+Development;Building+Business+Applications" alt="Full-Stack Developer" />
 
 Jakarta, Indonesia
 
-<p>
-  <a href="https://linkedin.com/in/fahrezyromeropurba">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  &nbsp;
-  <a href="https://portezy.vercel.app">
-    <img src="https://img.shields.io/badge/Portfolio-1E293B?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
-  </a>
-  &nbsp;
-  <a href="mailto:fahrezyromeropurba@gmail.com">
-    <img src="https://img.shields.io/badge/Email-1E293B?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/fahrezyromeropurba)
+[![Portfolio](https://img.shields.io/badge/Portfolio-1E293B?style=for-the-badge&logo=vercel&logoColor=white)](https://portezy.vercel.app)
+[![Email](https://img.shields.io/badge/Email-1E293B?style=for-the-badge&logo=gmail&logoColor=white)](mailto:fahrezyromeropurba@gmail.com)
 
 </div>
 
 ## About Me
 
-I'm **Fahrezy Agil Drano Romero Purba**, a Full-Stack Developer based in Jakarta, Indonesia, with hands-on experience developing business applications, internal reporting dashboards, and features for existing web platforms.
+I'm **Fahrezy Agil Drano Romero Purba**, a Full-Stack Developer with experience building business applications, internal reporting dashboards, and features for existing web platforms.
 
-I work primarily with PHP, Laravel, MySQL, and JavaScript, with a focus on backend development, API integration, database management, and responsive web interfaces.
+My primary stack is PHP, Laravel, MySQL, and JavaScript. I work across backend development, API integration, database management, and responsive interfaces.
+
 
 ## Tech Stack & Tools
 
